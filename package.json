@@ -1,0 +1,9 @@
+{
+  "name": "postal-spectre-detector",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Generative AI Diffusion Artifact Detector & Semantic Contradiction / Cognitive Depletion Scorer for Political Direct-Mail Intelligence",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
